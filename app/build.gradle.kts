@@ -19,8 +19,8 @@ android {
         applicationId = "com.one.root"
         minSdk = 30
         targetSdk = 37
-        versionCode = 40
-        versionName = "3.0"
+        versionCode = 47
+        versionName = "3.2-s928u-ezl3"
         ndk {
             abiFilters += "arm64-v8a"
         }
